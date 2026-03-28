@@ -1,0 +1,6 @@
+filename,invoice_number,date,vendor,subtotal,tax,total,status
+invoice_001.pdf,INV-2024-0847,15/03/2024,Acme Corp,1250.0,250.0,1250.0,complete
+invoice_002.pdf,INV-2024-0848,16 March 2024,GlobalTech Ltd,3200.0,640.0,3840.0,complete
+invoice_003.pdf,,,,,,,"parse_error:missing_invoice_number,date,vendor,total"
+invoice_004.pdf,INV-2024-0850,18/03/2024,Smith & Co Professional Services,890.5,178.1,1068.6,complete
+invoice_005.pdf,INV-2024-0851,2024-03-19,DataFlow Systems,2500.0,500.0,2500.0,complete
